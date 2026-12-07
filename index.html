@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <title>StarWars- Build Your Own Lightsaber!</title>
+  </head>
+
+  <body>
+    <div class="control-columns">
+      <div class="outlayer">
+        <div class="rows">
+          <div class="box-toprow center-content">
+            <img
+              src="images/lightsabers/DookuStyle.png"
+              class="clickable2"
+              onclick="addDookuSaber()" 
+            />
+          </div>
+          <div class="box-toprow center-content">
+            <img src="images/lightsabers/AnakinStyle.png" class="clickable1" onclick="addAnakinSaber()" />
+          </div>
+          <div class="box-toprow center-content">
+            <img src="images/lightsabers/Vader.png" class="clickable2" onclick="addVaderSaber()" />
+          </div>
+          <div class="box-toprow center-content">
+            <img src="images/lightsabers/DoubleBlade.png" class="clickable1 smaller-img" onclick="addDoubleSaber()"/>
+          </div>
+        </div>
+
+        <div class="rows">
+          <div class="box-middlerow center-content">
+            <img
+              src="images/kyber-crystals/OrangeLightsaberCrystal.png"
+              class="clickable4" onclick="addOrange()"
+            />
+          </div>
+          <div class="box-middlerow center-content">
+            <img
+              src="images/kyber-crystals/RedLightsaberCrystal.png"
+              class="clickable2" onclick="addRed()"
+            />
+          </div>
+          <div class="box-middlerow center-content">
+            <img
+              src="images/kyber-crystals/Purplecrystal.png"
+              class="clickable5 smaller-img"  onclick="addPurple()"
+            />
+          </div>
+          <div class="box-middlerow center-content">
+            <img
+              src="images/kyber-crystals/GreenKyber.png"
+              class="clickable6 smaller-img"  onclick="addGreen()"
+            />
+          </div>
+          <div class="box-middlerow center-content">
+            <img
+              src="images/kyber-crystals/BlueLightsaberCrystal.png"
+              class="clickable1 blue-img" onclick="addBlue()"
+            />
+          </div>
+          <div class="box-middlerow center-content">
+            <img
+              src="images/kyber-crystals/YellowKyber.png"
+              class="clickable7 smaller-img" onclick="addYellow()" 
+            />
+          </div>
+          <div class="box-middlerow center-content">
+            <img
+              src="images/kyber-crystals/WhiteLightsaberCrystal.png"
+              class="clickable3" onclick="addWhite()"
+            />
+          </div>
+        </div>
+
+        <div class="rows">
+          <div class="box-toprow center-content">
+            <img
+              src="images/star-wars-star-travel (2).png"
+              class="clickable1"
+              onclick="firstCircle()"
+            />
+          </div>
+          <div class="box-toprow center-content">
+            <img
+              src="images/full-scale-travel.png"
+              class="clickable3"
+              onclick="secondCircle()"
+            />
+          </div>
+          <div class="box-toprow center-content">
+            <img
+              src="images/hyperspace+starfield.png"
+              class="clickable1"
+              onclick="thirdCircle()"
+            />
+          </div>
+          <div class="box-toprow center-content">
+            <img
+              src="images/modern-travel.png"
+              class="clickable3"
+              onclick="fourthCircle()"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="column-one">
+        <div class="rows center-content">
+          <img src=""  class="clickable3 " id="lightsaber-selection"/>
+        </div>
+        <div class="rows center-content"> 
+          <img src=""  class="clickable3" id="crystal-selection" />
+        </div>
+        <div class="rows center-content"> 
+          <img src=""  class="clickable3" id="sound-selection" />
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <div class="column-two image-background center-content">
+      <div class="restart-button center-content"
+        onclick="restartChoices()"> 
+        Restart
+    </div>
+      <div class="change-page center-content"
+      onclick="goToKyberPage()"> 
+      Learn More!
+  </div>
+    </div>
+    <!--enter TWO columns-->
+    <audio src="sounds/doublesaber.mp3" id="sound-double"></audio>
+    <audio src="sounds/sound2.mp3" id="sound-normal"></audio>
+    <audio src="sounds/sound3.mp3" id="sound-sharp"></audio>
+    <audio src="sounds/sound4.mp3" id="sound-smooth"></audio>
+    <audio src="sounds/clicksound.wav" id="click"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
