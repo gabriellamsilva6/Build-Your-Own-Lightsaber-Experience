@@ -34,5 +34,5 @@ function goToBuildpage() {
   
   setTimeout(function () {
      window.location.href = "../index.html";
-  }, 500);
+  }, 400);
 }
