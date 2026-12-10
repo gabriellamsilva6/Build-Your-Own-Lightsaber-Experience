@@ -30,6 +30,9 @@ function whiteInfo() {
 }
 
 function goToBuildpage() {
-  window.location.href = "../index.html";
   document.getElementById("click").play();
+  
+  setTimeout(function () {
+     window.location.href = "../index.html";
+  }, 100);
 }
