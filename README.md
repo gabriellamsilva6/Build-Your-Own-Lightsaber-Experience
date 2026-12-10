@@ -9,5 +9,5 @@ This project is my first front-end website, created as part of my web developmen
 - User-centered design informed by UX testing.
 
 ## Process Documentation
-- ##See: 'IterationProcessSlides.pdf'
-- ##See: 'UXFeedback.pdf'
+- **See**: 'IterationProcessSlides.pdf'
+- **See**: 'UXFeedback.pdf'
