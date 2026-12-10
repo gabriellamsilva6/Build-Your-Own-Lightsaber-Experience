@@ -86,7 +86,7 @@ function restartChoices() {
 
   setTimeout(function () {
     location.reload();
-  }, 100);
+  }, 1000);
 }
 function goToKyberPage() {
   document.getElementById("click").play();
