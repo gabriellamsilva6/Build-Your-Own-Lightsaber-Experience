@@ -83,9 +83,15 @@ function addWhite() {
 
 function restartChoices() {
   document.getElementById("click").play();
-  location.reload();
+
+  setTimeout(function () {
+    location.reload();
+  }, 100);
 }
 function goToKyberPage() {
-  window.location.href = "./kyber page/crystal.html";
   document.getElementById("click").play();
+
+  setTimeout(function () {
+    window.location.href = "./kyber page/crystal.html";
+  }, 100);
 }
