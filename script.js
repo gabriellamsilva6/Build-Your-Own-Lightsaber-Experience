@@ -93,5 +93,5 @@ function goToKyberPage() {
 
   setTimeout(function () {
     window.location.href = "./kyber page/crystal.html";
-  }, 300);
+  },400);
 }
