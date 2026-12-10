@@ -8,13 +8,12 @@ body {
 
 .row {
   height: 100%;
-  width: 33.33%;
+  width: calc(100% / 3);
   display: block;
-  border: 1px solid white;
 }
 .box {
-  height: 33.33%;
-  width: 100%;
+  height: calc(100% / 3 - 4px);
+  width: calc(100% - 4px);
   border: 2px solid white;
 }
 .box-two {
